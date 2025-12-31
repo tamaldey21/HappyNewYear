@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy New Year 2026 | Tamal's Greeting</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Name Input Page -->
+    <div id="nameInputPage" class="page active">
+        <div class="top-message">
+            <p>🎉 Welcome to a brand new beginning! 🎉</p>
+        </div>
+        <div class="name-input-container">
+            <div class="holographic-title">Welcome to 2026</div>
+            <p class="subtitle">Enter your name to begin the celebration</p>
+            <input type="text" id="userName" placeholder="Your Name" maxlength="30">
+            <button id="startBtn" class="holographic-btn">Start Celebration</button>
+        </div>
+    </div>
+
+    <!-- Page 2: New Year Card Design -->
+    <div id="page2" class="page card-page">
+        <div class="card-background"></div>
+        <div class="snowflakes"></div>
+        
+        <div class="card-content">
+            <h1 class="card-title-happy">Happy</h1>
+            <h1 class="card-title-year">New Year</h1>
+            
+            <!-- Christmas Tree -->
+            <div class="christmas-tree">
+                <div class="tree-top"></div>
+                <div class="tree-middle"></div>
+                <div class="tree-bottom"></div>
+                <div class="tree-trunk"></div>
+                <!-- Tree Decorations -->
+                <div class="ornament ornament-1"></div>
+                <div class="ornament ornament-2"></div>
+                <div class="ornament ornament-3"></div>
+                <div class="ornament ornament-4"></div>
+                <div class="ornament ornament-5"></div>
+                <div class="star-top"></div>
+            </div>
+            
+            <div class="card-year">2026</div>
+        </div>
+        
+        <!-- 2025 Reflection Section -->
+        <div class="reflection-section">
+            <h2 class="reflection-title">Reflecting on 2025</h2>
+            
+            <div class="reflection-content">
+                <div class="reflection-card good-things">
+                    <h3>✨ The Good Times ✨</h3>
+                    <ul>
+                        <li>Technological breakthroughs and innovations</li>
+                        <li>Moments of unity and global cooperation</li>
+                        <li>Personal growth and self-discovery</li>
+                        <li>Celebrations of love, friendship, and family</li>
+                        <li>New opportunities and open doors</li>
+                        <li>Beautiful memories created together</li>
+                    </ul>
+                </div>
+                
+                <div class="reflection-card bad-things">
+                    <h3>💪 The Challenges We Overcame 💪</h3>
+                    <ul>
+                        <li>Difficulties that made us stronger</li>
+                        <li>Obstacles that taught us resilience</li>
+                        <li>Moments of uncertainty we navigated</li>
+                        <li>Losses that reminded us to cherish what we have</li>
+                        <li>Struggles that shaped our character</li>
+                        <li>Lessons learned from setbacks</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="reflection-message">
+                <p>Every experience, good or bad, has been a stepping stone to where we are today. As we bid farewell to 2025, we carry forward the wisdom, strength, and joy it brought us.</p>
+            </div>
+            
+            <div class="made-by">
+                <p>Made with ❤️ by <span class="author-name">Tamal Dey</span></p>
+            </div>
+        </div>
+        
+        <!-- Navigation Button -->
+        <button class="next-btn" id="nextToPage3">Continue →</button>
+    </div>
+
+    <!-- Page 3: Greeting Card -->
+    <div id="page3" class="page greeting-card-page">
+        <!-- Animated Background -->
+        <div class="page3-background">
+            <div class="floating-hearts"></div>
+            <div class="floating-stars"></div>
+            <div class="sparkle-effects"></div>
+        </div>
+        
+        <!-- Particle Canvas -->
+        <canvas id="particleCanvas"></canvas>
+        
+        <!-- Greeting Card -->
+        <div class="greeting-card-wrapper">
+            <div class="greeting-card">
+                <!-- Card Front Design -->
+                <div class="card-decorative-top"></div>
+                
+                <!-- Greeting Header -->
+                <div class="greeting-header">
+                    <h1 class="greeting-title">Happy New Year</h1>
+                    <h2 class="greeting-year">2026</h2>
+                </div>
+                
+                <!-- Personalized Name -->
+                <div class="greeting-name-section">
+                    <p class="greeting-to">Dear</p>
+                    <h1 class="greeting-name" id="displayName"></h1>
+                </div>
+                
+                <!-- Main Wish Message -->
+                <div class="greeting-message">
+                    <p class="wish-paragraph">
+                        The future is an unwritten story, a vast landscape of possibilities waiting for your unique touch. As you step into 2026, may your path be illuminated by clarity and purpose, leading you toward horizons more vibrant than any you have previously known.
+                    </p>
+                    <p class="wish-paragraph">
+                        Let this coming year be the one where your potential meets opportunity, and your dreams find their way into reality. May the best of your past be the worst of your future.
+                    </p>
+                    <p class="wish-paragraph">
+                        The magic of a new year is not in the date, but in the decision to start fresh. May 2026 be the year you chase your wildest dreams.
+                    </p>
+                </div>
+                
+                <!-- Signature -->
+                <div class="greeting-signature">
+                    <p class="signature-text">With love and best wishes,</p>
+                    <p class="signature-author">Tamal Dey</p>
+                </div>
+                
+                <div class="card-decorative-bottom"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
